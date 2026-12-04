@@ -1,0 +1,197 @@
+estimand,strategy,split,plan_weeks,test_weeks,control_pct,se_gain_pct
+Cohort: Equal,Greedy,7,W_251..W_257,W_258..W_264,34.98971356,12.19271726
+Cohort: Equal,Control-only,7,W_251..W_257,W_258..W_264,34.98971356,14.27572412
+Cohort: Equal,Greedy,8,W_252..W_258,W_259..W_265,32.04620984,10.41474494
+Cohort: Equal,Control-only,8,W_252..W_258,W_259..W_265,32.04620984,12.21126325
+Cohort: Equal,Greedy,9,W_253..W_259,W_260..W_266,35.73350214,12.44465691
+Cohort: Equal,Control-only,9,W_253..W_259,W_260..W_266,35.73350214,12.83928167
+Cohort: Equal,Greedy,10,W_254..W_260,W_261..W_267,37.44263333,11.38545519
+Cohort: Equal,Control-only,10,W_254..W_260,W_261..W_267,37.44263333,11.90603394
+Cohort: Equal,Greedy,11,W_255..W_261,W_262..W_268,37.68001266,11.99524899
+Cohort: Equal,Control-only,11,W_255..W_261,W_262..W_268,37.68001266,12.83892889
+Cohort: Equal,Greedy,12,W_256..W_262,W_263..W_269,35.44864694,11.18719918
+Cohort: Equal,Control-only,12,W_256..W_262,W_263..W_269,35.44864694,12.03157715
+Cohort: Equal,Greedy,13,W_257..W_263,W_264..W_270,36.03418262,12.77617
+Cohort: Equal,Control-only,13,W_257..W_263,W_264..W_270,36.03418262,13.47461608
+Cohort: Equal,Greedy,14,W_258..W_264,W_265..W_271,35.52777338,12.46381905
+Cohort: Equal,Control-only,14,W_258..W_264,W_265..W_271,35.52777338,12.56482115
+Cohort: Equal,Greedy,15,W_259..W_265,W_266..W_272,33.56543757,12.95999148
+Cohort: Equal,Control-only,15,W_259..W_265,W_266..W_272,33.56543757,12.89508118
+Cohort: Equal,Greedy,16,W_260..W_266,W_267..W_273,34.19844912,11.23002793
+Cohort: Equal,Control-only,16,W_260..W_266,W_267..W_273,34.19844912,11.44103125
+Cohort: Equal,Greedy,17,W_261..W_267,W_268..W_274,33.54961228,11.13985117
+Cohort: Equal,Control-only,17,W_261..W_267,W_268..W_274,33.54961228,11.49244327
+Cohort: Equal,Greedy,18,W_262..W_268,W_269..W_275,34.34087672,12.30762592
+Cohort: Equal,Control-only,18,W_262..W_268,W_269..W_275,34.34087672,12.60491799
+Cohort: Equal,Greedy,19,W_263..W_269,W_270..W_276,33.45466055,12.75807921
+Cohort: Equal,Control-only,19,W_263..W_269,W_270..W_276,33.45466055,12.91874709
+Cohort: Equal,Greedy,20,W_264..W_270,W_271..W_277,34.73650894,12.55319537
+Cohort: Equal,Control-only,20,W_264..W_270,W_271..W_277,34.73650894,12.80395391
+Cohort: Exposure-like,Greedy,7,W_251..W_257,W_258..W_264,39.3258427,17.89134487
+Cohort: Exposure-like,Control-only,7,W_251..W_257,W_258..W_264,39.31001741,14.11199499
+Cohort: Exposure-like,Greedy,8,W_252..W_258,W_259..W_265,36.23991138,16.71021377
+Cohort: Exposure-like,Control-only,8,W_252..W_258,W_259..W_265,36.23991138,13.78075534
+Cohort: Exposure-like,Greedy,9,W_253..W_259,W_260..W_266,35.40117107,19.09716787
+Cohort: Exposure-like,Control-only,9,W_253..W_259,W_260..W_266,35.38534578,13.686287
+Cohort: Exposure-like,Greedy,10,W_254..W_260,W_261..W_267,40.35448647,18.23378499
+Cohort: Exposure-like,Control-only,10,W_254..W_260,W_261..W_267,40.35448647,10.80972966
+Cohort: Exposure-like,Greedy,11,W_255..W_261,W_262..W_268,41.0191486,19.12187651
+Cohort: Exposure-like,Control-only,11,W_255..W_261,W_262..W_268,41.0191486,12.26706051
+Cohort: Exposure-like,Greedy,12,W_256..W_262,W_263..W_269,39.67399905,18.57960883
+Cohort: Exposure-like,Control-only,12,W_256..W_262,W_263..W_269,39.67399905,11.99530334
+Cohort: Exposure-like,Greedy,13,W_257..W_263,W_264..W_270,38.59787941,17.74819308
+Cohort: Exposure-like,Control-only,13,W_257..W_263,W_264..W_270,38.59787941,13.32060831
+Cohort: Exposure-like,Greedy,14,W_258..W_264,W_265..W_271,38.45545181,17.15359843
+Cohort: Exposure-like,Control-only,14,W_258..W_264,W_265..W_271,38.45545181,12.48038461
+Cohort: Exposure-like,Greedy,15,W_259..W_265,W_266..W_272,37.3476816,17.97074806
+Cohort: Exposure-like,Control-only,15,W_259..W_265,W_266..W_272,37.3476816,13.19524221
+Cohort: Exposure-like,Greedy,16,W_260..W_266,W_267..W_273,37.45845862,18.57567604
+Cohort: Exposure-like,Control-only,16,W_260..W_266,W_267..W_273,37.44263333,13.21663155
+Cohort: Exposure-like,Greedy,17,W_261..W_267,W_268..W_274,35.97088147,17.80463959
+Cohort: Exposure-like,Control-only,17,W_261..W_267,W_268..W_274,35.98670676,11.97837394
+Cohort: Exposure-like,Greedy,18,W_262..W_268,W_269..W_275,37.205254,17.4767688
+Cohort: Exposure-like,Control-only,18,W_262..W_268,W_269..W_275,37.205254,11.74462371
+Cohort: Exposure-like,Greedy,19,W_263..W_269,W_270..W_276,36.76214591,18.63189747
+Cohort: Exposure-like,Control-only,19,W_263..W_269,W_270..W_276,36.76214591,12.25931312
+Cohort: Exposure-like,Greedy,20,W_264..W_270,W_271..W_277,36.96787466,19.98985599
+Cohort: Exposure-like,Control-only,20,W_264..W_270,W_271..W_277,36.96787466,13.35428727
+Cohort: Priority early,Greedy,7,W_251..W_257,W_258..W_264,40.18040829,19.26798026
+Cohort: Priority early,Control-only,7,W_251..W_257,W_258..W_264,40.18040829,12.81134383
+Cohort: Priority early,Greedy,8,W_252..W_258,W_259..W_265,37.50593448,17.65936163
+Cohort: Priority early,Control-only,8,W_252..W_258,W_259..W_265,37.50593448,12.82457891
+Cohort: Priority early,Greedy,9,W_253..W_259,W_260..W_266,34.87893654,20.71559662
+Cohort: Priority early,Control-only,9,W_253..W_259,W_260..W_266,34.87893654,13.70896271
+Cohort: Priority early,Greedy,10,W_254..W_260,W_261..W_267,40.33866118,20.17991687
+Cohort: Priority early,Control-only,10,W_254..W_260,W_261..W_267,40.33866118,10.53039657
+Cohort: Priority early,Greedy,11,W_255..W_261,W_262..W_268,41.38313024,20.67708352
+Cohort: Priority early,Control-only,11,W_255..W_261,W_262..W_268,41.36730495,11.31135838
+Cohort: Priority early,Greedy,12,W_256..W_262,W_263..W_269,40.5918658,20.48254829
+Cohort: Priority early,Control-only,12,W_256..W_262,W_263..W_269,40.5918658,11.0493319
+Cohort: Priority early,Greedy,13,W_257..W_263,W_264..W_270,39.21506567,19.28276135
+Cohort: Priority early,Control-only,13,W_257..W_263,W_264..W_270,39.21506567,12.7071945
+Cohort: Priority early,Greedy,14,W_258..W_264,W_265..W_271,38.66118057,18.52660576
+Cohort: Priority early,Control-only,14,W_258..W_264,W_265..W_271,38.66118057,12.14981181
+Cohort: Priority early,Greedy,15,W_259..W_265,W_266..W_272,37.42680804,18.80055155
+Cohort: Priority early,Control-only,15,W_259..W_265,W_266..W_272,37.42680804,12.05531588
+Cohort: Priority early,Greedy,16,W_260..W_266,W_267..W_273,38.28137364,20.06806763
+Cohort: Priority early,Control-only,16,W_260..W_266,W_267..W_273,38.28137364,13.00929187
+Cohort: Priority early,Greedy,17,W_261..W_267,W_268..W_274,36.65136889,19.91003375
+Cohort: Priority early,Control-only,17,W_261..W_267,W_268..W_274,36.66719418,11.73851468
+Cohort: Priority early,Greedy,18,W_262..W_268,W_269..W_275,37.55341035,19.41174496
+Cohort: Priority early,Control-only,18,W_262..W_268,W_269..W_275,37.55341035,11.77501159
+Cohort: Priority early,Greedy,19,W_263..W_269,W_270..W_276,37.25272986,19.66970864
+Cohort: Priority early,Control-only,19,W_263..W_269,W_270..W_276,37.25272986,11.01527315
+Cohort: Priority early,Greedy,20,W_264..W_270,W_271..W_277,37.37933217,21.86428976
+Cohort: Priority early,Control-only,20,W_264..W_270,W_271..W_277,37.37933217,13.09253835
+Cohort: Priority late,Greedy,7,W_251..W_257,W_258..W_264,34.87893654,18.2666509
+Cohort: Priority late,Control-only,7,W_251..W_257,W_258..W_264,34.87893654,10.98821372
+Cohort: Priority late,Greedy,8,W_252..W_258,W_259..W_265,34.60990663,16.72963566
+Cohort: Priority late,Control-only,8,W_252..W_258,W_259..W_265,34.60990663,9.545626995
+Cohort: Priority late,Greedy,9,W_253..W_259,W_260..W_266,38.74030701,16.83639486
+Cohort: Priority late,Control-only,9,W_253..W_259,W_260..W_266,38.74030701,10.16221823
+Cohort: Priority late,Greedy,10,W_254..W_260,W_261..W_267,35.51194809,18.41905579
+Cohort: Priority late,Control-only,10,W_254..W_260,W_261..W_267,35.51194809,11.22984259
+Cohort: Priority late,Greedy,11,W_255..W_261,W_262..W_268,36.60389302,18.04504293
+Cohort: Priority late,Control-only,11,W_255..W_261,W_262..W_268,36.60389302,10.8203057
+Cohort: Priority late,Greedy,12,W_256..W_262,W_263..W_269,34.87893654,17.80784924
+Cohort: Priority late,Control-only,12,W_256..W_262,W_263..W_269,34.87893654,9.556527906
+Cohort: Priority late,Greedy,13,W_257..W_263,W_264..W_270,37.69583795,20.52786195
+Cohort: Priority late,Control-only,13,W_257..W_263,W_264..W_270,37.69583795,12.10604613
+Cohort: Priority late,Greedy,14,W_258..W_264,W_265..W_271,35.76515271,21.64793439
+Cohort: Priority late,Control-only,14,W_258..W_264,W_265..W_271,35.76515271,10.6425005
+Cohort: Priority late,Greedy,15,W_259..W_265,W_266..W_272,34.13514797,19.54428056
+Cohort: Priority late,Control-only,15,W_259..W_265,W_266..W_272,34.13514797,10.50148237
+Cohort: Priority late,Greedy,16,W_260..W_266,W_267..W_273,34.86311125,17.72373429
+Cohort: Priority late,Control-only,16,W_260..W_266,W_267..W_273,34.86311125,7.915013851
+Cohort: Priority late,Greedy,17,W_261..W_267,W_268..W_274,35.89175502,18.60206695
+Cohort: Priority late,Control-only,17,W_261..W_267,W_268..W_274,35.89175502,10.84541956
+Cohort: Priority late,Greedy,18,W_262..W_268,W_269..W_275,35.60689983,18.40103405
+Cohort: Priority late,Control-only,18,W_262..W_268,W_269..W_275,35.60689983,10.99978449
+Cohort: Priority late,Greedy,19,W_263..W_269,W_270..W_276,34.49912961,18.71378758
+Cohort: Priority late,Control-only,19,W_263..W_269,W_270..W_276,34.49912961,11.49114811
+Cohort: Priority late,Greedy,20,W_264..W_270,W_271..W_277,37.31603102,17.91867166
+Cohort: Priority late,Control-only,20,W_264..W_270,W_271..W_277,37.31603102,9.60016902
+Early event-time (g-1 base),Greedy,7,W_251..W_257,W_258..W_264,31.397373,6.567011406
+Early event-time (g-1 base),Control-only,7,W_251..W_257,W_258..W_264,31.397373,9.522238664
+Early event-time (g-1 base),Greedy,8,W_252..W_258,W_259..W_265,28.42221871,5.65984634
+Early event-time (g-1 base),Control-only,8,W_252..W_258,W_259..W_265,28.42221871,7.734894441
+Early event-time (g-1 base),Greedy,9,W_253..W_259,W_260..W_266,29.40338661,8.317829245
+Early event-time (g-1 base),Control-only,9,W_253..W_259,W_260..W_266,29.38756132,8.434124392
+Early event-time (g-1 base),Greedy,10,W_254..W_260,W_261..W_267,33.3755341,6.564144423
+Early event-time (g-1 base),Control-only,10,W_254..W_260,W_261..W_267,33.3755341,7.108472236
+Early event-time (g-1 base),Greedy,11,W_255..W_261,W_262..W_268,34.32505143,7.077401112
+Early event-time (g-1 base),Control-only,11,W_255..W_261,W_262..W_268,34.32505143,7.995337071
+Early event-time (g-1 base),Greedy,12,W_256..W_262,W_263..W_269,32.29941446,6.444269266
+Early event-time (g-1 base),Control-only,12,W_256..W_262,W_263..W_269,32.29941446,7.411921132
+Early event-time (g-1 base),Greedy,13,W_257..W_263,W_264..W_270,31.85630638,7.310597395
+Early event-time (g-1 base),Control-only,13,W_257..W_263,W_264..W_270,31.85630638,8.191355151
+Early event-time (g-1 base),Greedy,14,W_258..W_264,W_265..W_271,30.98591549,7.125410238
+Early event-time (g-1 base),Control-only,14,W_258..W_264,W_265..W_271,30.98591549,7.12606845
+Early event-time (g-1 base),Greedy,15,W_259..W_265,W_266..W_272,29.08688084,7.658484712
+Early event-time (g-1 base),Control-only,15,W_259..W_265,W_266..W_272,29.08688084,7.546891003
+Early event-time (g-1 base),Greedy,16,W_260..W_266,W_267..W_273,29.83066941,6.933497754
+Early event-time (g-1 base),Control-only,16,W_260..W_266,W_267..W_273,29.83066941,7.051853015
+Early event-time (g-1 base),Greedy,17,W_261..W_267,W_268..W_274,28.88115208,6.489194523
+Early event-time (g-1 base),Control-only,17,W_261..W_267,W_268..W_274,28.88115208,6.828751357
+Early event-time (g-1 base),Greedy,18,W_262..W_268,W_269..W_275,29.79901883,7.214148359
+Early event-time (g-1 base),Control-only,18,W_262..W_268,W_269..W_275,29.79901883,7.506570523
+Early event-time (g-1 base),Greedy,19,W_263..W_269,W_270..W_276,28.9919291,7.780378536
+Early event-time (g-1 base),Control-only,19,W_263..W_269,W_270..W_276,28.9919291,7.997069464
+Early event-time (g-1 base),Greedy,20,W_264..W_270,W_271..W_277,29.64076594,8.301634614
+Early event-time (g-1 base),Control-only,20,W_264..W_270,W_271..W_277,29.64076594,8.536260741
+Late event-time (g-1 base),Greedy,7,W_251..W_257,W_258..W_264,37.68001266,16.4386901
+Late event-time (g-1 base),Control-only,7,W_251..W_257,W_258..W_264,37.68001266,17.84577097
+Late event-time (g-1 base),Greedy,8,W_252..W_258,W_259..W_265,35.17961703,14.35272124
+Late event-time (g-1 base),Control-only,8,W_252..W_258,W_259..W_265,35.17961703,15.81667135
+Late event-time (g-1 base),Greedy,9,W_253..W_259,W_260..W_266,39.95885425,15.74360166
+Late event-time (g-1 base),Control-only,9,W_253..W_259,W_260..W_266,39.95885425,16.35232931
+Late event-time (g-1 base),Greedy,10,W_254..W_260,W_261..W_267,40.21205887,15.35037489
+Late event-time (g-1 base),Control-only,10,W_254..W_260,W_261..W_267,40.21205887,15.87188173
+Late event-time (g-1 base),Greedy,11,W_255..W_261,W_262..W_268,40.06963127,15.87458305
+Late event-time (g-1 base),Control-only,11,W_255..W_261,W_262..W_268,40.08545656,16.63406051
+Late event-time (g-1 base),Greedy,12,W_256..W_262,W_263..W_269,37.9015667,15.10535784
+Late event-time (g-1 base),Control-only,12,W_256..W_262,W_263..W_269,37.9015667,15.78430175
+Late event-time (g-1 base),Greedy,13,W_257..W_263,W_264..W_270,39.10428865,16.98534223
+Late event-time (g-1 base),Control-only,13,W_257..W_263,W_264..W_270,39.12011394,17.50190341
+Late event-time (g-1 base),Greedy,14,W_258..W_264,W_265..W_271,38.80360817,16.58093917
+Late event-time (g-1 base),Control-only,14,W_258..W_264,W_265..W_271,38.80360817,16.83833508
+Late event-time (g-1 base),Greedy,15,W_259..W_265,W_266..W_272,36.9203988,17.05249034
+Late event-time (g-1 base),Control-only,15,W_259..W_265,W_266..W_272,36.9203988,17.04287034
+Late event-time (g-1 base),Greedy,16,W_260..W_266,W_267..W_273,37.53758506,14.7870798
+Late event-time (g-1 base),Control-only,16,W_260..W_266,W_267..W_273,37.53758506,15.0908413
+Late event-time (g-1 base),Greedy,17,W_261..W_267,W_268..W_274,37.12612755,15.15943391
+Late event-time (g-1 base),Control-only,17,W_261..W_267,W_268..W_274,37.12612755,15.46556011
+Late event-time (g-1 base),Greedy,18,W_262..W_268,W_269..W_275,37.74331382,16.46933905
+Late event-time (g-1 base),Control-only,18,W_262..W_268,W_269..W_275,37.7591391,16.69548032
+Late event-time (g-1 base),Greedy,19,W_263..W_269,W_270..W_276,36.88874822,16.69335882
+Late event-time (g-1 base),Control-only,19,W_263..W_269,W_270..W_276,36.88874822,16.77109472
+Late event-time (g-1 base),Greedy,20,W_264..W_270,W_271..W_277,38.42380123,16.03255686
+Late event-time (g-1 base),Control-only,20,W_264..W_270,W_271..W_277,38.42380123,16.25804027
+Common base t=0 (equal event-time),Greedy,7,W_251..W_257,W_258..W_264,49.16917234,29.22641861
+Common base t=0 (equal event-time),Control-only,7,W_251..W_257,W_258..W_264,49.16917234,29.07938135
+Common base t=0 (equal event-time),Greedy,8,W_252..W_258,W_259..W_265,49.62810571,29.01538577
+Common base t=0 (equal event-time),Control-only,8,W_252..W_258,W_259..W_265,49.62810571,28.9064866
+Common base t=0 (equal event-time),Greedy,9,W_253..W_259,W_260..W_266,47.57081817,29.04981039
+Common base t=0 (equal event-time),Control-only,9,W_253..W_259,W_260..W_266,47.57081817,28.88296352
+Common base t=0 (equal event-time),Greedy,10,W_254..W_260,W_261..W_267,49.39072638,29.01852455
+Common base t=0 (equal event-time),Control-only,10,W_254..W_260,W_261..W_267,49.39072638,28.9618459
+Common base t=0 (equal event-time),Greedy,11,W_255..W_261,W_262..W_268,49.53315398,29.16250826
+Common base t=0 (equal event-time),Control-only,11,W_255..W_261,W_262..W_268,49.53315398,28.99695626
+Common base t=0 (equal event-time),Greedy,12,W_256..W_262,W_263..W_269,49.59645514,29.18375079
+Common base t=0 (equal event-time),Control-only,12,W_256..W_262,W_263..W_269,49.59645514,29.08196507
+Common base t=0 (equal event-time),Greedy,13,W_257..W_263,W_264..W_270,49.45402754,28.97316795
+Common base t=0 (equal event-time),Control-only,13,W_257..W_263,W_264..W_270,49.45402754,28.66377471
+Common base t=0 (equal event-time),Greedy,14,W_258..W_264,W_265..W_271,49.34325051,28.74992055
+Common base t=0 (equal event-time),Control-only,14,W_258..W_264,W_265..W_271,49.3590758,28.4291924
+Common base t=0 (equal event-time),Greedy,15,W_259..W_265,W_266..W_272,49.20082292,28.90900791
+Common base t=0 (equal event-time),Control-only,15,W_259..W_265,W_266..W_272,49.18499763,28.58543148
+Common base t=0 (equal event-time),Greedy,16,W_260..W_266,W_267..W_273,49.18499763,29.05661574
+Common base t=0 (equal event-time),Control-only,16,W_260..W_266,W_267..W_273,49.20082292,28.82970527
+Common base t=0 (equal event-time),Greedy,17,W_261..W_267,W_268..W_274,49.18499763,29.12140563
+Common base t=0 (equal event-time),Control-only,17,W_261..W_267,W_268..W_274,49.18499763,28.93560459
+Common base t=0 (equal event-time),Greedy,18,W_262..W_268,W_269..W_275,49.26412407,29.01489105
+Common base t=0 (equal event-time),Control-only,18,W_262..W_268,W_269..W_275,49.26412407,28.79905389
+Common base t=0 (equal event-time),Greedy,19,W_263..W_269,W_270..W_276,49.27994936,29.15887774
+Common base t=0 (equal event-time),Control-only,19,W_263..W_269,W_270..W_276,49.29577465,28.92057093
+Common base t=0 (equal event-time),Greedy,20,W_264..W_270,W_271..W_277,49.05839532,29.154158
+Common base t=0 (equal event-time),Control-only,20,W_264..W_270,W_271..W_277,49.04257003,29.05456486

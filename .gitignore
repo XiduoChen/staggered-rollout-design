@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Raw Kaggle M5 and reconstructed panel CSVs (reproducible via reconstruct_m5_panel.py)
+sales_train_evaluation.csv
+m5_panel_6319x27.csv
