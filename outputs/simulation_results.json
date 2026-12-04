@@ -1,0 +1,87 @@
+{
+  "seed": 20261204,
+  "regime_specific_mc": {
+    "draws": 200000,
+    "exact_variance": 0.0460063103808539,
+    "mc_variance": 0.04600152127474042,
+    "relative_error_pct": 0.010409672225031308,
+    "untreated_plugin_variance": 0.04099487670977562
+  },
+  "laminar_greedy_enumeration": {
+    "instances": 60,
+    "attainable_budgets_checked": 327,
+    "failures": 0
+  },
+  "end_to_end_stochastic_audit": {
+    "allocation_untreated": [
+      129,
+      128,
+      127,
+      125,
+      125,
+      366
+    ],
+    "allocation_corrected": [
+      129,
+      128,
+      127,
+      125,
+      125,
+      366
+    ],
+    "allocation_identical": true,
+    "variance_increase_pct": 0.018800640546356995,
+    "se_gain_untreated_pct": 11.333497574002582,
+    "se_gain_corrected_pct": 11.330123849213846
+  },
+  "misalignment_and_baselines": {
+    "head_to_head_CS": {
+      "ours_allocation": [
+        40,
+        38,
+        37,
+        35,
+        32,
+        30,
+        138
+      ],
+      "linear_allocation": [
+        29,
+        59,
+        58,
+        58,
+        58,
+        59,
+        29
+      ],
+      "se_ours": 0.06542788471060305,
+      "se_linear": 0.0997480742509539,
+      "se_uniform": 0.08066435013508785,
+      "linear_penalty_vs_ours_pct": 52.45498871338113,
+      "uniform_penalty_vs_ours_pct": 23.287418647076663
+    },
+    "additional_baselines_N2000": {
+      "rho=0.2": {
+        "linear_ramp_se_gain_pct": -18.484693199479562,
+        "ctrl_cap_20_se_gain_pct": 6.476539161926064,
+        "ctrl_cap_33_se_gain_pct": 9.832277278844515,
+        "ctrl_cap_50_se_gain_pct": 3.7735150183616617,
+        "greedy_se_gain_pct": 10.032335250153357
+      },
+      "rho=0.5": {
+        "linear_ramp_se_gain_pct": -21.48335761952289,
+        "ctrl_cap_20_se_gain_pct": 8.091410674706445,
+        "ctrl_cap_33_se_gain_pct": 13.929046057798434,
+        "ctrl_cap_50_se_gain_pct": 10.22326982862416,
+        "greedy_se_gain_pct": 13.989142112849285
+      },
+      "rho=0.8": {
+        "linear_ramp_se_gain_pct": -24.25854424464793,
+        "ctrl_cap_20_se_gain_pct": 9.64851312750189,
+        "ctrl_cap_33_se_gain_pct": 18.001140170349515,
+        "ctrl_cap_50_se_gain_pct": 16.79579377849263,
+        "greedy_se_gain_pct": 18.86675847646324
+      }
+    }
+  }
+}
